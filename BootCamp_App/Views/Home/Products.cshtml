@@ -1,0 +1,37 @@
+﻿@model IEnumerable<BootCamp_App.Models.Product>
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h1>Product List</h1>
+@if (!Model?.Any()?? true)
+{
+    <p>No Products fond.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Product Name</th>
+                <th>Price</th>
+                
+             </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.ProductName</td>
+                <td>@item.Price</td>
+             </tr>
+            }
+        </tbody>
+    </table>
+}
+<p>
+    <a asp-controller="Home" asp-action"Index">Back to Home</a>
+</p>

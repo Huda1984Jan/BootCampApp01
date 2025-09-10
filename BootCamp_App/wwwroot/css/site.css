@@ -1,0 +1,103 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+body {
+    margin: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f9fbe7, #e1f5fe);
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* زر إضافة */
+.btn-success {
+    background-color: #43a047;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+    .btn-success:hover {
+        background-color: #2e7d32;
+    }
+
+/* جدول منسق */
+.table {
+    width: 85%;
+    margin: auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    border-spacing: 0 8px;
+    overflow: hidden;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.15);
+}
+
+    .table thead {
+        background: linear-gradient(90deg, #42a5f5, #1e88e5);
+        color: #fff;
+        text-align: center;
+    }
+
+    .table th, .table td {
+        padding: 15px;
+        text-align: center;
+        border-bottom: 1px solid #eee;
+    }
+
+    .table tbody tr:hover {
+        background-color: #f1f8e9;
+        transition: 0.3s;
+    }
+
+/* الأزرار مع أيقونات */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+    padding: 6px 12px;
+}
+
+.btn-warning {
+    background-color: #ffb74d;
+    border: none;
+    border-radius: 5px;
+}
+
+    .btn-warning:hover {
+        background-color: #fb8c00;
+    }
+
+.btn-danger {
+    background-color: #ef5350;
+    border: none;
+    border-radius: 5px;
+}
+
+    .btn-danger:hover {
+        background-color: #c62828;
+    }
