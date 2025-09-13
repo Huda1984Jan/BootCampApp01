@@ -1,4 +1,4 @@
-using BootCamp_App.Data;
+﻿using BootCamp_App.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using BootCamp_App.Models;
@@ -15,12 +15,17 @@ namespace BootCamp_App.Controllers
         // GET: Products
         public IActionResult Index()
         {
-            IEnumerable<Product> Products = _context.Products.ToList();
-            return View(Products);
+            //IEnumerable<Product> Products = _context.Products.ToList();
+            var products = _context.Products
+                                     .Include(p => p.Category) // نجيب التصنيف مع المنتج
+                                     .AsNoTracking()
+                                     .ToList();
+            return View(products);
+            
         }
         // GET: Products
         [HttpGet]
-        public IActionResult GetAllEmp(int? id)
+        public IActionResult GetAllProduct(int? id)
         {
             IEnumerable<Product> Products = _context.Products.ToList();
             return View(Products);
